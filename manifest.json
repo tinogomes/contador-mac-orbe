@@ -1,0 +1,11 @@
+{
+  "id": "com.tinogomes.contador",
+  "name": "Contador",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "author": "Celestino Gomes",
+  "description": "Cotnador simples",
+  "symbol": "drop.fill",
+  "sizes": ["small"],
+  "refreshSeconds": 60
+}
